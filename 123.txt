@@ -1,0 +1,11 @@
+Title,Author,Genre,BookType,Pages,Duration_Minutes,Cost
+Clean Code,Robert Martin,Programming,Printed,464.0,null,232.00
+The Pragmatic Programmer,Andrew Hunt,Programming,Printed,352.0,null,176.00
+Atomic Habits,James Clear,Self-Help,Audio,null,320.0,80.00
+Deep Learning,Ian Goodfellow,AI,Printed,775.0,null,387.50
+Project Hail Mary,Andy Weir,Sci-Fi,Audio,null,960.0,240.00
+Thinking in Java,Bruce Eckel,Programming,Printed,1150.0,null,575.00
+The Psychology of Money,Morgan Housel,Finance,Audio,null,340.0,85.00
+Database System Concepts,Silberschatz,Databases,Printed,1376.0,null,688.00
+The Hobbit,J.R.R. Tolkien,Fantasy,Audio,null,680.0,170.00
+Design Patterns,Gamma et al.,Software Engineering,Printed,395.0,null,197.50
